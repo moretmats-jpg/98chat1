@@ -1,0 +1,16 @@
+{
+  "name": "win98-chat",
+  "version": "1.0.0",
+  "description": "Windows 98 styled chat app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "form-data": "^4.0.4",
+    "multer": "^1.4.5-lts.1",
+    "node-fetch": "^2.7.0",
+    "socket.io": "^4.7.5"
+  }
+}
